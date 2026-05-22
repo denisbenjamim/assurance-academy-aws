@@ -1,4 +1,4 @@
-package br.com.denisbenjamim;
+package br.com.denisbenjamim.distancia;
 
 import org.eclipse.microprofile.openapi.annotations.Operation;
 import org.eclipse.microprofile.openapi.annotations.tags.Tag;

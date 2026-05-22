@@ -1,4 +1,4 @@
-package br.com.denisbenjamim;
+package br.com.denisbenjamim.distancia;
 
 import jakarta.enterprise.context.ApplicationScoped;
 
