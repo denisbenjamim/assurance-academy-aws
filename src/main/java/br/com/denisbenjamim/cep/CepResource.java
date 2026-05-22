@@ -1,4 +1,4 @@
-package br.com.denisbenjamim;
+package br.com.denisbenjamim.cep;
 
 import org.eclipse.microprofile.openapi.annotations.Operation;
 import org.eclipse.microprofile.openapi.annotations.tags.Tag;
@@ -19,11 +19,23 @@ public class CepResource {
     @RestClient
     ViaCepClient viaCepClient;
 
+    
+
+//    @Inject
+//    MysqlService mysqlService;
+
     @GET
     @Path("/{cep}")
-    @Operation(summary = "Consulta informações de um CEP",
-               description = "Fornece um CEP e retorna as informações associadas, como logradouro, bairro, cidade e estado.")
+    @Operation(summary = "Consulta informações de um CEP", description = "Fornece um CEP e retorna as informações associadas, como logradouro, bairro, cidade e estado.")
     public CepDto buscar(String cep) {
-        return viaCepClient.buscar(cep);
+        // Instant inicio = Instant.now();
+        CepDto buscar = viaCepClient.buscar(cep);
+
+        // long duracao = java.time.Duration.between(inicio, Instant.now()).toMillis();
+        // mysqlService.inserir(duracao, buscar);
+        
+       return buscar;
     }
+
+   
 }

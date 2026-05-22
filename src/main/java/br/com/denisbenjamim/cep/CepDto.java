@@ -1,4 +1,4 @@
-package br.com.denisbenjamim;
+package br.com.denisbenjamim.cep;
 
 public record CepDto(
     String cep,

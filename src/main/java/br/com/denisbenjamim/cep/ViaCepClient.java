@@ -1,4 +1,4 @@
-package br.com.denisbenjamim;
+package br.com.denisbenjamim.cep;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 
